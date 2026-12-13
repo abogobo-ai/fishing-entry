@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,Geneva,sans-serif;background:linear-gradient(#bfe9f7,#eaf9ff 55%,#d8f2fb);color:#0b3a52}
+#wrap{max-width:1280px;margin:0 auto;padding:10px 14px}
+header{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+h1{margin:2px 0;font-size:34px;letter-spacing:1px;color:#075e86;text-shadow:0 2px 0 #fff}
+.tag{margin:0;font-size:13px;color:#2a6a8a;max-width:420px}
+#hud{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:#fff;border:2px solid #8fd2ea;border-radius:10px;padding:5px 11px;font-weight:bold;font-size:15px;box-shadow:0 2px 0 #bfe6f4}
+.chip small{display:block;font-size:9px;color:#5a93ad;letter-spacing:1px}
+#stage{display:flex;gap:12px;margin-top:8px}
+canvas{background:#dff5fd;border:3px solid #7cc6e4;border-radius:14px;box-shadow:0 6px 18px rgba(20,110,150,.25);cursor:crosshair}
+#panel{flex:1;min-width:300px;background:rgba(255,255,255,.92);border:3px solid #8fd2ea;border-radius:14px;padding:10px;display:flex;flex-direction:column}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1;padding:8px 4px;border:2px solid #8fd2ea;background:#eaf7fd;border-radius:9px;font-weight:bold;color:#075e86;cursor:pointer;font-size:14px}
+.tabs button.on{background:#0e86b8;color:#fff}
+.tab{margin-top:9px;font-size:13px;overflow-y:auto;max-height:380px;min-height:300px}
+.hidden{display:none}
+.row{display:flex;justify-content:space-between;gap:8px;padding:4px 6px;border-bottom:1px dashed #c4e6f2}
+.row b{color:#075e86}
+.total{font-size:16px;font-weight:bold;background:#eaf7fd;border-radius:8px;padding:7px;margin-top:7px}
+.order{border:2px solid #c4e6f2;border-radius:9px;padding:6px 8px;margin-bottom:6px}
+.order.done{border-color:#57c785;background:#eafff2}
+.bar{height:8px;background:#dff2fa;border-radius:5px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:#19a7ce}
+.shopitem{border:2px solid #c4e6f2;border-radius:9px;padding:7px 9px;margin-bottom:7px}
+.shopitem button{float:right;background:#f59e0b;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:bold;cursor:pointer}
+.shopitem button:disabled{background:#b9d4df;cursor:default}
+#msg{min-height:38px;margin-top:8px;background:#fff7e0;border:2px solid #f2cf7a;border-radius:9px;padding:7px 9px;font-size:13px;font-weight:bold;color:#7a5410}
+#help{font-size:12px;color:#2a6a8a;margin-top:8px;line-height:1.55}
+footer{text-align:center;font-size:12px;color:#5a93ad;padding:8px}

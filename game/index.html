@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICEHOLE LEDGER — 18 species, 4 depth zones, 12 market orders, 1 glacier leviathan</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="wrap">
+  <header>
+    <h1>🧊 ICEHOLE LEDGER</h1>
+    <p class="tag">High noon on a frozen glacier lake. Drill, drop, fight the tension — sell the day in the ledger.</p>
+    <div id="hud"></div>
+  </header>
+  <section id="stage">
+    <canvas id="cv" width="860" height="620"></canvas>
+    <aside id="panel">
+      <div class="tabs">
+        <button data-tab="ledger" class="on">📒 Ledger</button>
+        <button data-tab="orders">🧾 Orders <span id="ordbadge"></span></button>
+        <button data-tab="shop">🛒 Shop</button>
+      </div>
+      <div id="tab-ledger" class="tab"></div>
+      <div id="tab-orders" class="tab hidden"></div>
+      <div id="tab-shop" class="tab hidden"></div>
+      <div id="msg"></div>
+      <div id="help">
+        <b>Move</b> mouse / ←→ &nbsp; <b>Drop / lift</b> click or Space<br>
+        <b>Depth</b> W/S or ↑↓ &nbsp; <b>Reel</b> hold Space / mouse<br>
+        Keep tension in the green. Red = line snaps. Deep zones pay more.
+      </div>
+    </aside>
+  </section>
+  <footer>18 species · 4 depth zones · 12 market orders · 6 upgrades · 1 glacier leviathan · one bright day (3:00)</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
